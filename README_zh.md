@@ -474,7 +474,7 @@
 - **[Langfuse Agent Graphs](https://langfuse.com/docs/observability/features/agent-graphs)** — Langfuse — *文档* — 将多步 Agent 执行可视化为图，便于检查工具调用、分支和嵌套 span。
 - **[W&B Weave](https://github.com/wandb/weave)** — Weights & Biases — *工具/代码库* — @weave.op trace tree 和基于 scorer 的 eval harness。🆕
 - **[Braintrust](https://www.braintrust.dev/)** — Braintrust — *工具* — 将离线实验和生产日志连接起来的 eval + observability 平台。
-
+- **[Atlas ADE](https://github.com/The-Anthropocene/ade)** — Connor Roberts / Practice Atlas Ltd — *工具/代码库, 2026* — 一个架在 Claude Code、Codex、OpenCode、Pi、Grok Build 和 Antigravity CLI 之上的元 harness，控制层完全可读：每次停顿都由声明式路由表处理，独立的审查角色，基于代码图选择测试，记录以只追加方式存放在独立的 git 分支上。🆕
 **必读：** OpenAI Agents SDK · LangGraph · OpenTelemetry · LangSmith
 
 ---
