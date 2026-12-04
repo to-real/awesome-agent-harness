@@ -485,6 +485,8 @@ Markers: 🆕 = released/updated 2025–2026 · ⚠️ = caveat · **(MUST)** = 
 
 - **[Deep Agents v0.6 — Harness Profiles](https://www.langchain.com/blog/deep-agents-0-6)** — LangChain (Sydney Runkle) — *blog, May 2026* — Harness configuration as a named, versionable, per-model unit — base prompt, tool descriptions, middleware — with built-in profiles per model. Evidence that harness tuning is becoming a first-class product surface. 🆕
 
+- **[Atlas ADE](https://github.com/The-Anthropocene/ade)** — Connor Roberts / Practice Atlas Ltd — *tool/repo, 2026* — A meta-harness over Claude Code, Codex, OpenCode, Pi, Grok Build and Antigravity CLI whose control layer you can read in full: a declarative routing table for every stop, a separate reviewer seat, graph-selected tests, and append-only records on their own git branch. 🆕
+
 ### Harness Tools & Utilities
 
 - **[Harbor](https://github.com/harbor-framework/harbor)** — Harbor Framework — *tool/repo* — Framework for running agent evals + creating RL environments. Powers Terminal-Bench 2.0. 🆕

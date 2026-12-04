@@ -454,6 +454,7 @@
 - **[Open SWE](https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents)** — LangChain — *博客/代码库, 2026* — 内部编程 Agent 的 MIT 框架——把 Stripe/Ramp/Coinbase 的内部模式开源：Slack/Linear/GitHub 集成、隔离云沙箱、精选工具集、确定性中间件钩子、兜底开 PR 的安全网。组织内部 Agent 的蓝本。🆕
 - **[deepagents](https://github.com/langchain-ai/deepagents)** — LangChain — *工具/代码库* — "电池全含"的 MIT 开源 Agent Harness：规划、虚拟文件系统、子 Agent 委派、上下文管理。deep-agents 系列文章背后的那个工件。🆕
 - **[Deep Agents v0.6 — Harness Profiles](https://www.langchain.com/blog/deep-agents-0-6)** — LangChain (Sydney Runkle) — *博客, 2026.05* — 把 Harness 配置变成可命名、可版本化、按模型区分的单元（基础 prompt、工具描述、中间件），并为各模型内置官方 profile。Harness 调优正在成为一等产品面。🆕
+- **[Atlas ADE](https://github.com/The-Anthropocene/ade)** — Connor Roberts / Practice Atlas Ltd — *工具/代码库, 2026* — 一个架在 Claude Code、Codex、OpenCode、Pi、Grok Build 和 Antigravity CLI 之上的元 harness，控制层完全可读：每次停顿都由声明式路由表处理，独立的审查角色，基于代码图选择测试，记录以只追加方式存放在独立的 git 分支上。🆕
 
 ### Harness 工具与实用程序
 - **[Harbor](https://github.com/harbor-framework/harbor)** — Harbor Framework — *工具/代码库* — 运行 agent eval、创建 RL 环境的框架，支撑 Terminal-Bench 2.0。🆕
