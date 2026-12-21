@@ -221,6 +221,8 @@ Markers: 🆕 = released/updated 2025–2026 · ⚠️ = caveat · **(MUST)** = 
 
 - **[Production Agents Self-Heal](https://www.langchain.com/blog/production-agents-self-heal)** — LangChain — *blog, 2026* — Post-deploy regression detection as a harness job: error signatures bucketed and compared against a 7-day baseline (Poisson test), a triage agent checking causal links to the diff, then an agent opening the fix PR. The whole loop runs without a human. 🆕
 
+- **[Async tasks](https://docs.acedata.cloud/en/concepts/async-tasks)** — Ace Data Cloud — *docs, 2026* — A worked API example for persisting request state: save the task ID after submission, resume polling from that ID, and use the task state to decide when to stop. 🆕
+
 **Must-reads:** OpenAI (Codex loop) · Anthropic (long-running) · LangChain (improving deep agents)
 
 ---
