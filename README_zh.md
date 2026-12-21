@@ -217,6 +217,8 @@
 
 - **[Production Agents Self-Heal](https://www.langchain.com/blog/production-agents-self-heal)** — LangChain — *博客, 2026* — 部署后的回归检测成为 Harness 的职责：错误按签名分桶，与 7 天基线做 Poisson 检验，triage agent 核查因果链，再由编码 Agent 提交修复 PR——全程无人值守。🆕
 
+- **[异步任务](https://docs.acedata.cloud/zh-Hans/concepts/async-tasks)** — Ace Data Cloud — *文档, 2026* — 用一个接口示例讲清异步任务的断点恢复：提交后持久化任务 ID，中断后用同一个 ID 继续轮询，按照任务终态结束流程。🆕
+
 **必读：** OpenAI（Codex 循环） · Anthropic（长时运行） · LangChain（改进 Deep Agents）
 
 ---
