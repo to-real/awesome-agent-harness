@@ -448,6 +448,8 @@ Markers: 🆕 = released/updated 2025–2026 · ⚠️ = caveat · **(MUST)** = 
 
 **Must-reads:** Anthropic (managed agents) · GitHub (Squad) · MAST
 
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** — pNet — *tool/repo, 2026* — An example of keeping role definitions, model profiles, and validated task handoffs separate across three coding clients. 🆕
+
 ---
 
 ## 12 · Frameworks & Tools

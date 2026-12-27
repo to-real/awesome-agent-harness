@@ -427,6 +427,8 @@
 
 **必读：** Anthropic（Managed Agents） · GitHub（Squad） · MAST
 
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** — pNet — *tool/repo, 2026* — 展示如何在三种编码客户端中分别管理角色定义、模型档位和经过校验的任务交接。🆕
+
 ---
 
 ## 12 · 框架与工具
