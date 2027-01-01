@@ -291,6 +291,8 @@
 
 - **[MemCollab: Cross-Agent Memory Collaboration via Contrastive Trajectory Distillation](https://arxiv.org/abs/2603.23234)** — Chang 等 — *论文, 2026* — 通过轨迹蒸馏实现多 Agent 之间的记忆协作。🆕
 
+- **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)** — Wang 等 — *论文, 2026.11* — 多个用户共用多个 Agent 时，一条经验该记给谁？MixUA 根据它对谁有用、会泄露什么，把经验分别存到用户-Agent 对、用户、Agent 或全局。5 个用户、7 个 Agent 的实验中，通过率比无记忆最多高 16 个百分点，比单一全局记忆最多高 5 个百分点。🆕
+
 - **[Filesystem as Agent Memory](https://openai.com/index/harness-engineering/)** — OpenAI — *博客, 2026.02* — "从 Agent 的角度看，任何不在上下文中的东西实际上都不存在。" 也见「必读入门集」。
 
 - **[How We Built Agent Builder's Memory System](https://www.langchain.com/blog/how-we-built-agent-builders-memory-system)** — LangChain — *博客, 2026* — 记忆 = Agent 在运行热路径上自己编辑的一组文件（AGENTS.md、skills、tools.json、自由知识文件）——底层并没有真文件系统（Postgres 虚拟 FS），结构化文件做 schema 校验，默认人工审批以防提示注入。"Agent 怎么管理自己的配置"的生产级答案。🆕

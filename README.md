@@ -295,6 +295,8 @@ Markers: 🆕 = released/updated 2025–2026 · ⚠️ = caveat · **(MUST)** = 
 
 - **[MemCollab: Cross-Agent Memory Collaboration via Contrastive Trajectory Distillation](https://arxiv.org/abs/2603.23234)** — Chang et al. — *paper, 2026* — Memory collaboration across multiple agents via trajectory distillation. 🆕
 
+- **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)** — Wang et al. — *paper, Nov 2026* — MixUA decides who each learned lesson belongs to (one user-agent pair, a user, an agent, or everyone) by whom it helps and what it may disclose. Worth reading if one harness serves several users and agents: pass rate rises by up to 16 points over no memory and 5 over a single global memory (five users, seven agents). 🆕
+
 - **[Filesystem as Agent Memory](https://openai.com/index/harness-engineering/)** — OpenAI — *blog, Feb 2026* — "From the agent's point of view, anything it cannot access in-context effectively does not exist." The repo as externalized memory. Also listed in Must-Read Starter Set.
 
 - **[How We Built Agent Builder's Memory System](https://www.langchain.com/blog/how-we-built-agent-builders-memory-system)** — LangChain — *blog, 2026* — Memory as files the agent edits in the hot path (AGENTS.md, skills, tools.json, freeform knowledge) — with no real filesystem underneath (Postgres-backed virtual FS), schema validation, and human approval by default against prompt injection. A production answer to "how does an agent own its own config?" 🆕
